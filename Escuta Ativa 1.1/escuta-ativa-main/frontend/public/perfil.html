@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Escuta Ativa - Meu Perfil</title>
+  <link rel="stylesheet" href="meuperfil.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h2>Meu perfil</h2>
+    
+  </header>
+
+  <main class="container">
+
+
+    <section class="parte1">
+      <h3>Você não está sozinho(a)<br>seus problemas não são fúteis</h3>
+    </section>
+
+    <div id="lista-mensagens"></div>
+    
+    <form id="mensagem">
+      <input type="text" name="mensagem" placeholder="Como você está?" required>
+      <button type="submit">Enviar</button>
+    </form>
+    <a class="link" href="index.html">Logout</a>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.classList.toggle("show");
+    }
+  </script>
+  <script src="./script.js"></script>
+
+  
+</body>
+</html>
