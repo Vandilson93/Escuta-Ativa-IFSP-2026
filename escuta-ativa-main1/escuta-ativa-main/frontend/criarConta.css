@@ -1,0 +1,115 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Cores principais */
+:root {
+  --azul-bebe: #d0eaff;
+  --cinza-claro: #f5f5f5;
+  --branco: #ffffff;
+  --texto: #333;
+}
+
+/* Fundo geral */
+body {
+  background-color: var(--cinza-claro);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+  background-color: var(--azul-bebe);
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.cabecalho h2 {
+  font-size: 24px;
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+/* Main */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Formulário de criar conta */
+.criar-conta {
+  background-color: var(--branco);
+  padding: 50px;
+  border-radius: 30px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  border: 3px solid #9cf0ff;
+}
+
+.criar-conta h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: var(--texto);
+}
+
+/* Campos */
+.criar-conta input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.criar-conta input:focus {
+  border-color: #89c9ff;
+  outline: none;
+  box-shadow: 0 0 5px #a7d7ff;
+}
+
+/* Botão */
+.criar-conta button {
+  width: 100%;
+  padding: 14px;
+  background-color: #89c9ff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.criar-conta button:hover {
+  background-color: #6bb8f7;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .criar-conta {
+    padding: 30px 20px;
+  }
+
+  .criar-conta h2 {
+    font-size: 24px;
+  }
+
+  .cabecalho h2 {
+    font-size: 18px;
+  }
+}
